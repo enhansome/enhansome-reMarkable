@@ -21,7 +21,7 @@
                 "open_issues": 72,
                 "owner": "ddvk",
                 "repo": "rmfakecloud",
-                "stars": 1391,
+                "stars": 1393,
                 "topics": [
                   "remarkable-tablet"
                 ]
@@ -472,11 +472,11 @@
             "id": 8986217,
             "language": "Lua",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-27T19:02:29Z",
-            "open_issues": 1401,
+            "last_commit": "2026-11-28T15:24:54Z",
+            "open_issues": 1402,
             "owner": "koreader",
             "repo": "koreader",
-            "stars": 31370,
+            "stars": 31393,
             "topics": [
               "cbz",
               "djvu",
@@ -927,10 +927,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-11-26T16:05:58Z",
-            "open_issues": 24,
+            "open_issues": 25,
             "owner": "SamMorrowDrums",
             "repo": "remarkable-mcp",
-            "stars": 268,
+            "stars": 270,
             "topics": [
               "remarkable-tablet"
             ]
@@ -2011,7 +2011,7 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "Linux, MacOS, and Windows desktop app for managing mods on reMarkable tablets",
+            "description": "Linux, MacOS, Windows, iOS, and Android app for managing mods on reMarkable tablets",
             "homepage": "https://remanager.io",
             "id": 1134595696,
             "language": "Go",
@@ -2020,7 +2020,7 @@
             "open_issues": 13,
             "owner": "rmitchellscott",
             "repo": "reManager",
-            "stars": 418,
+            "stars": 420,
             "topics": [
               "remarkable-tablet"
             ]
@@ -2470,7 +2470,7 @@
             "open_issues": 16,
             "owner": "asivery",
             "repo": "rm-appload",
-            "stars": 118,
+            "stars": 119,
             "topics": [
               "qml",
               "remarkable-tablet"
@@ -2490,8 +2490,8 @@
             "id": 918612096,
             "language": null,
             "license": "GPL-3.0",
-            "last_commit": "2026-11-21T14:33:51Z",
-            "open_issues": 8,
+            "last_commit": "2026-11-28T16:52:07Z",
+            "open_issues": 5,
             "owner": "FouzR",
             "repo": "xovi-extensions",
             "stars": 95,
@@ -3981,6 +3981,31 @@
         },
         {
           "node_type": "item",
+          "title": "remarkable-nixos",
+          "description": "Run NixOS on your reMarkable Pro Paper Move (others possible)",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "NixOS on the reMarkable Pro (Paper Move for now, others possible)",
+            "homepage": null,
+            "id": 1295282743,
+            "language": "Nix",
+            "license": "MIT",
+            "last_commit": "2026-11-23T17:59:13Z",
+            "open_issues": 1,
+            "owner": "gitman-101111",
+            "repo": "remarkable-nixos",
+            "stars": 10,
+            "topics": [
+              "nixos",
+              "remarkable-paper-pro-move",
+              "remarkable-tablet"
+            ]
+          },
+          "first_seen": "2026-08-28T21:11:43.125Z"
+        },
+        {
+          "node_type": "item",
           "title": "mail2rm",
           "description": "Mail PDF documents to your reMarkable cloud using your mail transport agent e.g. postfix.",
           "children": [],
@@ -3997,31 +4022,6 @@
             "repo": "mail2rm",
             "stars": 9,
             "topics": []
-          },
-          "first_seen": "2026-08-28T21:11:43.125Z"
-        },
-        {
-          "node_type": "item",
-          "title": "remarkable-nixos",
-          "description": "Run NixOS on your reMarkable Pro Paper Move (others possible)",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "NixOS on the reMarkable Pro (Paper Move for now, others possible)",
-            "homepage": null,
-            "id": 1295282743,
-            "language": "Nix",
-            "license": "MIT",
-            "last_commit": "2026-11-23T17:59:13Z",
-            "open_issues": 1,
-            "owner": "gitman-101111",
-            "repo": "remarkable-nixos",
-            "stars": 9,
-            "topics": [
-              "nixos",
-              "remarkable-paper-pro-move",
-              "remarkable-tablet"
-            ]
           },
           "first_seen": "2026-08-28T21:11:43.125Z"
         },
@@ -4392,7 +4392,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T19:30:50.799Z",
+    "last_updated": "2026-11-28T18:16:55.080Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of projects related to the reMarkable tablet",
@@ -4401,10 +4401,10 @@
       "language": null,
       "license": "CC0-1.0",
       "last_commit": "2026-10-05T23:03:09Z",
-      "open_issues": 25,
+      "open_issues": 26,
       "owner": "reHackable",
       "repo": "awesome-reMarkable",
-      "stars": 7831,
+      "stars": 7830,
       "topics": [
         "awesome",
         "awesome-list",
