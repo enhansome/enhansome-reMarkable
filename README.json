@@ -18,10 +18,10 @@
                 "language": "Go",
                 "license": "AGPL-3.0",
                 "last_commit": "2026-10-28T14:35:12Z",
-                "open_issues": 72,
+                "open_issues": 75,
                 "owner": "ddvk",
                 "repo": "rmfakecloud",
-                "stars": 1395,
+                "stars": 1398,
                 "topics": [
                   "remarkable-tablet"
                 ]
@@ -69,7 +69,7 @@
                 "open_issues": 25,
                 "owner": "ddvk",
                 "repo": "rmapi",
-                "stars": 350,
+                "stars": 351,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:11:43.125Z"
@@ -254,10 +254,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-04-05T15:16:15Z",
-                "open_issues": 13,
+                "open_issues": 14,
                 "owner": "ricklupton",
                 "repo": "rmscene",
-                "stars": 156,
+                "stars": 157,
                 "topics": [
                   "remarkable-tablet"
                 ]
@@ -472,11 +472,11 @@
             "id": 8986217,
             "language": "Lua",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-29T17:55:34Z",
-            "open_issues": 1403,
+            "last_commit": "2026-11-30T20:19:24Z",
+            "open_issues": 1415,
             "owner": "koreader",
             "repo": "koreader",
-            "stars": 31440,
+            "stars": 31468,
             "topics": [
               "cbz",
               "djvu",
@@ -707,7 +707,7 @@
             "open_issues": 0,
             "owner": "iacobucci",
             "repo": "rm-ssh-explorer",
-            "stars": 1,
+            "stars": 2,
             "topics": []
           },
           "first_seen": "2026-10-06T10:30:18.286Z"
@@ -930,7 +930,7 @@
             "open_issues": 25,
             "owner": "SamMorrowDrums",
             "repo": "remarkable-mcp",
-            "stars": 270,
+            "stars": 271,
             "topics": [
               "remarkable-tablet"
             ]
@@ -1396,6 +1396,33 @@
         },
         {
           "node_type": "item",
+          "title": "Syncthing-for-reMarkable-AppLoad",
+          "description": "Syncthing appload app for reMarkable (incl. Paper Pro and Paper Pro Move).",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Appload app to easily install and monitor Syncthing.",
+            "homepage": null,
+            "id": 1099427920,
+            "language": "Rust",
+            "license": "NOASSERTION",
+            "last_commit": "2026-06-07T21:04:10Z",
+            "open_issues": 0,
+            "owner": "paviro",
+            "repo": "Syncthing-for-reMarkable",
+            "stars": 21,
+            "topics": [
+              "remarkable",
+              "remarkable-paper-pro",
+              "remarkable-tablet",
+              "rm-appload",
+              "xovi"
+            ]
+          },
+          "first_seen": "2026-08-28T21:11:43.125Z"
+        },
+        {
+          "node_type": "item",
           "title": "reMarkable RSS",
           "description": "Read RSS feeds on reMarkable via google drive integration. Automated Script to convert RSS-feeds as PDFs and upload to google drive.",
           "children": [],
@@ -1412,33 +1439,6 @@
             "repo": "Remarkable-RSS-Feed",
             "stars": 20,
             "topics": []
-          },
-          "first_seen": "2026-08-28T21:11:43.125Z"
-        },
-        {
-          "node_type": "item",
-          "title": "Syncthing-for-reMarkable-AppLoad",
-          "description": "Syncthing appload app for reMarkable (incl. Paper Pro and Paper Pro Move).",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Appload app to easily install and monitor Syncthing.",
-            "homepage": null,
-            "id": 1099427920,
-            "language": "Rust",
-            "license": "NOASSERTION",
-            "last_commit": "2026-06-07T21:04:10Z",
-            "open_issues": 0,
-            "owner": "paviro",
-            "repo": "Syncthing-for-reMarkable",
-            "stars": 20,
-            "topics": [
-              "remarkable",
-              "remarkable-paper-pro",
-              "remarkable-tablet",
-              "rm-appload",
-              "xovi"
-            ]
           },
           "first_seen": "2026-08-28T21:11:43.125Z"
         },
@@ -1614,7 +1614,7 @@
             "open_issues": 23,
             "owner": "kudrykv",
             "repo": "latex-yearly-planner",
-            "stars": 1541,
+            "stars": 1542,
             "topics": [
               "digital-planner",
               "digitalplanner",
@@ -2017,10 +2017,10 @@
             "language": "Go",
             "license": "GPL-3.0",
             "last_commit": "2026-11-22T17:37:55Z",
-            "open_issues": 13,
+            "open_issues": 14,
             "owner": "rmitchellscott",
             "repo": "reManager",
-            "stars": 420,
+            "stars": 421,
             "topics": [
               "remarkable-tablet"
             ]
@@ -2446,7 +2446,7 @@
             "open_issues": 5,
             "owner": "asivery",
             "repo": "rm-xovi-extensions",
-            "stars": 138,
+            "stars": 139,
             "topics": [
               "remarkable-paper-pro",
               "remarkable-tablet"
@@ -2470,7 +2470,7 @@
             "open_issues": 16,
             "owner": "asivery",
             "repo": "rm-appload",
-            "stars": 121,
+            "stars": 122,
             "topics": [
               "qml",
               "remarkable-tablet"
@@ -2608,6 +2608,32 @@
         },
         {
           "node_type": "item",
+          "title": "xovi-qmd-extensions (ingatellent)",
+          "description": "ingatellent/xovi-qmd-extensions",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "QoL qmd extension for xovi",
+            "homepage": null,
+            "id": 944724982,
+            "language": "QML",
+            "license": "GPL-2.0",
+            "last_commit": "2026-10-26T15:50:56Z",
+            "open_issues": 3,
+            "owner": "ingatellent",
+            "repo": "xovi-qmd-extensions",
+            "stars": 36,
+            "topics": [
+              "remarkable-2",
+              "remarkable-paper-pro",
+              "remarkable-paper-pro-move",
+              "remarkable-tablet"
+            ]
+          },
+          "first_seen": "2026-08-28T21:11:43.125Z"
+        },
+        {
+          "node_type": "item",
           "title": "xovi-qmd-extensions (rmitchellscott)",
           "description": "rmitchellscott/xovi-qmd-extensions",
           "children": [],
@@ -2624,32 +2650,6 @@
             "repo": "xovi-qmd-extensions",
             "stars": 36,
             "topics": [
-              "remarkable-tablet"
-            ]
-          },
-          "first_seen": "2026-08-28T21:11:43.125Z"
-        },
-        {
-          "node_type": "item",
-          "title": "xovi-qmd-extensions (ingatellent)",
-          "description": "ingatellent/xovi-qmd-extensions",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "QoL qmd extension for xovi",
-            "homepage": null,
-            "id": 944724982,
-            "language": "QML",
-            "license": "GPL-2.0",
-            "last_commit": "2026-10-26T15:50:56Z",
-            "open_issues": 3,
-            "owner": "ingatellent",
-            "repo": "xovi-qmd-extensions",
-            "stars": 35,
-            "topics": [
-              "remarkable-2",
-              "remarkable-paper-pro",
-              "remarkable-paper-pro-move",
               "remarkable-tablet"
             ]
           },
@@ -2959,7 +2959,7 @@
             "open_issues": 7,
             "owner": "GjjvdBurg",
             "repo": "paper2remarkable",
-            "stars": 387,
+            "stars": 388,
             "topics": [
               "arxiv",
               "remarkable",
@@ -2984,7 +2984,7 @@
             "open_issues": 19,
             "owner": "j6k4m8",
             "repo": "goosepaper",
-            "stars": 359,
+            "stars": 360,
             "topics": [
               "epub",
               "frof",
@@ -3016,7 +3016,7 @@
             "open_issues": 4,
             "owner": "Evidlo",
             "repo": "remarkable_news",
-            "stars": 302,
+            "stars": 303,
             "topics": [
               "remarkable-tablet"
             ]
@@ -3039,7 +3039,7 @@
             "open_issues": 6,
             "owner": "Evidlo",
             "repo": "remarkable_printer",
-            "stars": 301,
+            "stars": 302,
             "topics": [
               "remarkable-tablet"
             ]
@@ -3991,7 +3991,7 @@
             "id": 1295282743,
             "language": "Nix",
             "license": "MIT",
-            "last_commit": "2026-11-23T17:59:13Z",
+            "last_commit": "2026-11-30T19:02:11Z",
             "open_issues": 1,
             "owner": "gitman-101111",
             "repo": "remarkable-nixos",
@@ -4241,7 +4241,7 @@
             "open_issues": 30,
             "owner": "owulveryck",
             "repo": "goMarkableStream",
-            "stars": 761,
+            "stars": 763,
             "topics": [
               "golang",
               "remarkable-tablet"
@@ -4392,7 +4392,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T18:44:20.773Z",
+    "last_updated": "2026-11-30T23:27:26.971Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of projects related to the reMarkable tablet",
@@ -4404,7 +4404,7 @@
       "open_issues": 27,
       "owner": "reHackable",
       "repo": "awesome-reMarkable",
-      "stars": 7832,
+      "stars": 7835,
       "topics": [
         "awesome",
         "awesome-list",
